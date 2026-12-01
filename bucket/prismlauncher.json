@@ -1,5 +1,5 @@
 {
-    "version": "11.1.1",
+    "version": "12.0.0",
     "description": "An open source Minecraft launcher with the ability to manage multiple instances, accounts and mods. Focused on user freedom and free redistributability.",
     "homepage": "https://prismlauncher.org/",
     "license": "GPL-3.0-only",
@@ -12,8 +12,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/PrismLauncher/PrismLauncher/releases/download/11.1.1/PrismLauncher-Windows-MinGW-w64-11.1.1.zip",
-            "hash": "6c2cdfc2f31c609362f2a636c6674c766d62273be4969f5721a3fd00dc0f9b82"
+            "url": "https://github.com/PrismLauncher/PrismLauncher/releases/download/12.0.0/PrismLauncher-Windows-MinGW-w64-12.0.0.zip",
+            "hash": "df8b630d66b8953ca14cd59625f213118ddd79ebbc292ab0b84b4ceaf9601cae"
         }
     },
     "pre_install": [
